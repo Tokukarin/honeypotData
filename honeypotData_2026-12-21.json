@@ -1,0 +1,10 @@
+{"action": "login", "dest_ip": "0.0.0.0", "dest_port": "21", "password": "anonymous@", "protocol": "ftp", "src_ip": "207.175.58.113", "src_port": "37264", "status": "failed", "timestamp": "2026-12-21T02:31:04.574556", "username": "anonymous"}
+{"action": "command", "data": {"args": "()", "cmd": "QUIT"}, "dest_ip": "0.0.0.0", "dest_port": "21", "protocol": "ftp", "src_ip": "207.175.58.113", "src_port": "37264", "timestamp": "2026-12-21T02:31:04.591320"}
+{"action": "command", "data": {"args": "()", "cmd": "FEAT"}, "dest_ip": "0.0.0.0", "dest_port": "21", "protocol": "ftp", "src_ip": "147.182.241.81", "src_port": "40206", "timestamp": "2026-12-21T10:30:33.095333"}
+{"action": "command", "data": {"args": "('TLS',)", "cmd": "AUTH"}, "dest_ip": "0.0.0.0", "dest_port": "21", "protocol": "ftp", "src_ip": "147.182.241.81", "src_port": "40206", "timestamp": "2026-12-21T10:30:33.268326"}
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "1080", "protocol": "socks5", "src_ip": "66.132.172.128", "src_port": "5640", "timestamp": "2026-12-21T13:04:18.399480"}
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "1080", "protocol": "socks5", "src_ip": "66.132.172.128", "src_port": "5644", "timestamp": "2026-12-21T13:04:21.736823"}
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "1080", "protocol": "socks5", "src_ip": "66.132.172.128", "src_port": "5656", "timestamp": "2026-12-21T13:04:23.068817"}
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "1080", "protocol": "socks5", "src_ip": "66.132.172.128", "src_port": "18410", "timestamp": "2026-12-21T13:04:26.999427"}
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "1080", "protocol": "socks5", "src_ip": "66.132.172.128", "src_port": "18426", "timestamp": "2026-12-21T13:04:33.686194"}
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "21", "protocol": "ftp", "src_ip": "151.245.151.63", "src_port": "54116", "timestamp": "2026-12-21T17:21:35.009498"}
