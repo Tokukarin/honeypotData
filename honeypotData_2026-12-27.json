@@ -1,0 +1,8 @@
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "1080", "protocol": "socks5", "src_ip": "87.236.176.228", "src_port": "36403", "timestamp": "2026-12-27T04:00:53.751302"}
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "1080", "protocol": "socks5", "src_ip": "87.236.176.228", "src_port": "60663", "timestamp": "2026-12-27T04:00:56.858639"}
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "1080", "protocol": "socks5", "src_ip": "87.236.176.236", "src_port": "42987", "timestamp": "2026-12-27T04:01:08.955551"}
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "1080", "protocol": "socks5", "src_ip": "195.96.139.249", "src_port": "58823", "timestamp": "2026-12-27T04:01:24.052193"}
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "1080", "protocol": "socks5", "src_ip": "87.236.176.228", "src_port": "51307", "timestamp": "2026-12-27T04:01:39.148838"}
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "1080", "protocol": "socks5", "src_ip": "185.247.137.219", "src_port": "55905", "timestamp": "2026-12-27T04:01:54.244917"}
+{"action": "connection", "dest_ip": "0.0.0.0", "dest_port": "1080", "protocol": "socks5", "src_ip": "81.19.216.108", "src_port": "3784", "timestamp": "2026-12-27T05:06:21.005179"}
+{"action": "command", "data": {"args": "('SSL',)", "cmd": "AUTH"}, "dest_ip": "0.0.0.0", "dest_port": "21", "protocol": "ftp", "src_ip": "205.210.31.234", "src_port": "61980", "timestamp": "2026-12-27T18:15:01.148341"}
